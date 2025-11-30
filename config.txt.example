@@ -1,0 +1,11 @@
+# Конфигурация Telegram бота для заказов 3D печати
+# Скопируйте этот файл в config.txt и заполните своими данными
+
+# Токен бота от @BotFather
+BOT_TOKEN=123456789:ABCdefGHIjklMNOpqrsTUVwxyz
+
+# Username администратора (без символа @)
+ADMIN_USERNAME=your_username
+
+# Пароль для входа в админ-панель
+ADMIN_PASSWORD=your_secure_password
